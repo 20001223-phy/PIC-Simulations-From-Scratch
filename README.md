@@ -2,7 +2,7 @@
 
 A collection of computational physics projects developed from scratch using Python, with a focus on Particle-in-Cell (PIC) simulations and plasma physics.
 
-This repository documents a step-by-step exploration of numerical methods used in computational plasma physics, beginning with single-particle dynamics and progressing toward grid-based field calculations and particle-grid interactions, with the eventual goal of implementing self-consistent PIC simulations.
+This repository documents a step-by-step exploration of numerical methods used in computational plasma physics, beginning with single-particle dynamics and progressing toward grid-based field calculations, particle-grid interactions, and particle initialization, with the eventual goal of implementing self-consistent PIC simulations.
 
 ## Projects
 
@@ -24,6 +24,9 @@ Numerical calculation of the one-dimensional electric field from a prescribed Ga
 ### Project 05 — Grid-to-Particle Electric Field Interpolation
 Implementation of linear interpolation to estimate the electric field at particle positions from electric field values defined on grid nodes. Includes comparison with the analytical electric field and interpolation error analysis.
 
+### Project 06 — Particle Initialization
+Initialization of computational particles within a one-dimensional simulation domain, including the assignment of initial positions, velocities, charges, and masses. Includes visualization of the initial particle distribution and velocity distribution.
+
 ## Tools and Technologies
 
 - Python
@@ -42,8 +45,14 @@ Projects include source code, documentation, and visualizations where applicable
 
 The repository will progressively explore:
 
-- Particle initialization and numerical particle pushing
-- Integration of charge deposition, field solving, interpolation, and particle motion
+- Numerical particle pushing and time integration
+- Integration of particle initialization, charge deposition, field solving, interpolation, and particle motion
 - Self-consistent one-dimensional electrostatic PIC simulations
 - Plasma instabilities and wave phenomena
 - Extensions toward two-dimensional and electromagnetic PIC simulations
+
+## Author
+
+Laiba Iqbal
+
+[GitHub Profile](https://github.com/20001223-phy)
