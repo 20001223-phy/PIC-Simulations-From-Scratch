@@ -27,6 +27,13 @@ Implementation of linear interpolation to estimate the electric field at particl
 ### Project 06 — Particle Initialization
 Initialization of computational particles within a one-dimensional simulation domain, including the assignment of initial positions, velocities, charges, and masses. Includes visualization of the initial particle distribution and velocity distribution.
 
+### Project 07 — Particle Pusher
+
+Implementation of a vectorized particle pusher using the leapfrog integration method. Updates the positions and velocities of an initialized electron population under a prescribed uniform electric field, with numerical results compared against analytical solutions.
+
+Methods: Leapfrog integration, Newton's second law, numerical validation.
+
+
 ## Tools and Technologies
 
 - Python
