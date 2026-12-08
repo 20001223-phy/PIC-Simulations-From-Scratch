@@ -142,10 +142,23 @@ plt.savefig("figures/velocity_evolution.png", dpi=300)
 plt.show()
 
 # 14. COMPARE INITIAL AND FINAL VELOCITY DISTRIBUTIONS
+# 14. COMPARE INITIAL AND FINAL VELOCITY DISTRIBUTIONS
+
 plt.figure(figsize=(8, 5))
 
-plt.hist(v_initial, bins=15, alpha=0.6, label="Initial velocities")
-plt.hist(v_history[-1], bins=15, alpha=0.6, label="Final velocities")
+all_velocities = np.concatenate((v_initial, v_history[-1]))
+
+bins = np.linspace(
+    np.min(all_velocities),
+    np.max(all_velocities),
+    16
+)
+
+plt.hist(v_initial, bins=bins, alpha=0.6,
+         label="Initial velocities")
+
+plt.hist(v_history[-1], bins=bins, alpha=0.6,
+         label="Final velocities")
 
 plt.xlabel("Velocity (m/s)")
 plt.ylabel("Number of Particles")
